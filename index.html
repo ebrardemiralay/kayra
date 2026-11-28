@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Trafik Magandası</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- BAŞLANGIÇ EKRANI -->
+    <div id="startScreen" class="screen">
+        <div class="start-box">
+            <div class="little-stars">✧ ✦ ✧</div>
+
+            <h1>TRAFİK MAGANDASI KAYRA</h1>
+
+            <p class="subtitle">
+                slm bu trafik magandasi bir okuzun mini bir trafik macerasi oyunudur. Belirli bir puana ulastıgında oyun sona erecek. kolay gelsin cunku kolay gelmeyecek 👍🏿 iyi oyunlar cnm -made by ebrar. 🌹
+            </p>
+
+            <div class="instructions">
+                <p>⬆ ⬇ ⬅ ➡ tuslarını kullanarak hareket et.</p>
+                <p>
+                    ★ Yolda gördüğün yıldızları topla.
+                    <br>
+                    🚙 sevmedigin arabalara çarpmamaya çalış.
+                </p>
+            </div>
+
+            <button id="startButton">OYUNA BAŞLA</button>
+        </div>
+    </div>
+
+
+    <!-- OYUN EKRANI -->
+    <div id="gameScreen" class="screen hidden">
+        <div id="hud">
+            <div>SCORE: <span id="score">00000</span></div>
+            <div>GOAL: <span id="goal">00500</span></div>
+            <div>TOFAŞ: <span id="tofasCount">0</span></div>
+        </div>
+
+        <button id="soundToggle" class="sound-toggle" type="button" aria-pressed="true">
+            🔊 SES AÇIK
+        </button>
+
+        <div id="gameArea">
+            <div class="road-line line1"></div>
+            <div class="road-line line2"></div>
+            <div class="road-line line3"></div>
+            <div class="road-line line4"></div>
+
+            <img id="player" src="kayra2.png" alt="Oyuncu">
+
+            <div id="objects"></div>
+            <div id="gameMessage"></div>
+        </div>
+
+        <!-- MOBİL KONTROLLER -->
+        <div id="mobileControls">
+            <button class="control-btn" id="upBtn">▲</button>
+
+            <div class="middle-controls">
+                <button class="control-btn" id="leftBtn">◀</button>
+                <button class="control-btn" id="downBtn">▼</button>
+                <button class="control-btn" id="rightBtn">▶</button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- SEÇENEKLİ SORU TABELASI -->
+    <div id="choiceScreen" class="overlay hidden">
+        <div class="choice-box">
+            <div class="choice-icon">❔</div>
+
+            <h2 id="choiceQuestion">
+                TABELADA BİR SORU VAR
+            </h2>
+
+            <div class="choice-options">
+                <button id="choiceButtonA" type="button"></button>
+                <button id="choiceButtonB" type="button"></button>
+            </div>
+
+            <p id="choiceResult" class="hidden"></p>
+
+            <button id="choiceContinueButton" class="hidden" type="button">
+                DEVAM ET
+            </button>
+        </div>
+    </div>
+
+
+    <!-- NOT EKRANI -->
+    <div id="noteScreen" class="overlay hidden">
+        <div class="note-box">
+            <div class="note-star">✦</div>
+
+            <h2 id="noteTitle">BİR ŞEY BULDUN</h2>
+
+            <p id="noteText">...</p>
+
+            <button id="continueButton">
+                DEVAM ET
+            </button>
+        </div>
+    </div>
+
+
+    <!-- FİNAL EKRANI -->
+    <div id="endScreen" class="overlay hidden">
+        <div class="end-box">
+            <div class="final-stars">✧ ✦ ✧ ✦ ✧</div>
+
+            <div class="final-photo">
+                <img id="finalCar" src="kayra3.png" alt="Kayra'nın arabası">
+            </div>
+
+            <div id="finalScore">SCORE: 00000</div>
+
+            <h2>TEBRİKLER KAZANDİN!
+             SUPER BİR MAGANDASİN !!</h2>
+
+            <p>
+                sonunda mavi tofasina ulastin. odul olarak mavi tofasi ebrara verecekmissin. 🤗🤗
+            </p>
+
+            <p>
+                neyse tmm tmm dgm gnn ktlu olsn, iyi ki dogmussun. yeni yasin sana saglik ve huzur getirsin. hep mutlu ol. bir de yeni yasinda umarim olmezsin. canimin en disisin 🌹💙. (bir daha asla dogum gununu paragrafla kutlamayacagim buarada.)
+            </p>
+
+            <button id="restartButton">TEKRAR OYNA</button>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
